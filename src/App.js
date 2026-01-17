@@ -32,6 +32,12 @@ function App() {
         formData
       );
 
+      // await axios.post(
+      //   `${process.env.REACT_APP_BACKEND_URL}/api/support`,
+      //   formData
+      // );
+
+
       // 2️⃣ SAVE FORM DATA TO SUPABASE (ONLY USER INPUT)
       await supabase.from("agent_requests").insert([
         {
